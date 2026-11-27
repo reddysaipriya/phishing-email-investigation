@@ -1,0 +1,20 @@
+Return-Path: <rahul.mehta.ceo@freemail.example>
+Received: from mx.corp.example ([10.0.0.5]) by mail.corp.example with ESMTP;
+ Fri, 13 Mar 2026 10:03:21 +0000
+Received: from mail-out.freemail.example (unknown [192.0.2.140]) by
+ mx.corp.example with ESMTP; Fri, 13 Mar 2026 10:03:21 +0000
+Authentication-Results: mx.corp.example; spf=pass
+ smtp.mailfrom=freemail.example; dkim=pass header.d=freemail.example;
+ dmarc=pass header.from=freemail.example
+From: "Rahul Mehta (CEO)" <rahul.mehta.ceo@freemail.example>
+To: priya.finance@corp.example
+Subject: Quick favour, keep this confidential
+Date: Fri, 13 Mar 2026 10:03:21 +0000
+Message-ID: <case3@freemail.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hi Priya, I am in a meeting and cannot talk. I need you to buy 5 gift cards o=
+f 10,000 each for a client today. Send me the codes here. It is urgent and co=
+nfidential, do not tell anyone. I will reimburse you.

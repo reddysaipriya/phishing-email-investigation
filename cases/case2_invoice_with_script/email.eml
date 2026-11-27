@@ -1,0 +1,38 @@
+Return-Path: <accounts@global-vendor-pay.example>
+Received: from mx.corp.example ([10.0.0.5]) by mail.corp.example with ESMTP;
+ Fri, 13 Mar 2026 09:12:44 +0000
+Received: from smtp.global-vendor-pay.example (unknown [198.51.100.61]) by
+ mx.corp.example with ESMTP; Fri, 13 Mar 2026 09:12:44 +0000
+Authentication-Results: mx.corp.example; spf=softfail; dkim=none; dmarc=none
+From: "Accounts Receivable" <accounts@global-vendor-pay.example>
+To: finance@corp.example
+Subject: Overdue invoice 8812: final notice
+Date: Fri, 13 Mar 2026 09:12:44 +0000
+Message-ID: <case2@global-vendor-pay.example>
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="===============8302479146081710611=="
+
+--===============8302479146081710611==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+Final notice: invoice 8812 is overdue. Open the attached invoice immediately =
+to avoid a late payment charge.
+
+--===============8302479146081710611==
+Content-Type: application/octet-stream
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment; filename="Invoice_8812.pdf.js"
+MIME-Version: 1.0
+
+UExBQ0VIT0xERVIgVEVYVCAtIE5PVCBBIFJFQUwgU0NSSVBU
+
+--===============8302479146081710611==
+Content-Type: application/zip
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment; filename="Statement.zip"
+MIME-Version: 1.0
+
+UExBQ0VIT0xERVIgVEVYVCAtIE5PVCBBIFJFQUwgQVJDSElWRQ==
+
+--===============8302479146081710611==--
